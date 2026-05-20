@@ -152,65 +152,19 @@ const faqs = [
   }
 ];
 
-function Logo() {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 175 50"
-      className="h-10 w-auto"
-      role="img"
-      aria-label="Visitas al Cubo"
-    >
-      {/* Cara izquierda — tono medio visible sobre fondo oscuro */}
-      <polygon points="2,13 22,25 22,48 2,37" fill="#7a4820" />
-      {/* Cara superior */}
-      <polygon points="22,2 42,13 22,25 2,13" fill="#f0e4b6" />
-      {/* Cara derecha */}
-      <polygon points="42,13 42,37 22,48 22,25" fill="#c8a030" />
-
-      {/* Aristas en arena claro para que sean visibles sobre el fondo oscuro */}
-      <polygon
-        points="22,2 42,13 42,37 22,48 2,37 2,13"
-        fill="none"
-        stroke="#f2eadf"
-        strokeWidth="0.7"
-        strokeOpacity="0.35"
-        strokeLinejoin="round"
-      />
-      <line x1="22" y1="25" x2="42" y2="13" stroke="#f2eadf" strokeWidth="0.7" strokeOpacity="0.35" />
-      <line x1="22" y1="25" x2="2"  y2="13" stroke="#f2eadf" strokeWidth="0.7" strokeOpacity="0.35" />
-      <line x1="22" y1="25" x2="22" y2="48" stroke="#f2eadf" strokeWidth="0.7" strokeOpacity="0.35" />
-
-      {/* VISITAS³ */}
-      <text
-        x="52" y="30"
-        fontFamily="'Sora', Arial, sans-serif"
-        fontWeight="800"
-        fontSize="20"
-        fill="#e8c040"
-        letterSpacing="0.5"
-      >VISITAS³</text>
-
-      {/* AL CUBO */}
-      <text
-        x="53" y="45"
-        fontFamily="'Sora', Arial, sans-serif"
-        fontWeight="400"
-        fontSize="13"
-        fill="#ffffff"
-        letterSpacing="7"
-      >AL CUBO</text>
-    </svg>
-  );
-}
 
 function App() {
   return (
     <div className="min-h-screen bg-grain text-espresso">
       <header className="sticky top-0 z-50 border-b border-white/10 bg-espresso/95 backdrop-blur">
         <nav className="mx-auto flex w-full max-w-7xl items-center justify-between px-5 py-3 md:px-8">
-          <a href="#inicio" className="flex-shrink-0">
-            <Logo />
+          <a href="#inicio" className="relative h-11 w-28 flex-shrink-0 overflow-hidden block">
+            <img
+              src="/images/2.png"
+              alt="Visitas al Cubo"
+              className="absolute"
+              style={{ height: '140px', width: 'auto', top: '-52px', left: '0', mixBlendMode: 'lighten' }}
+            />
           </a>
 
           <div className="hidden items-center gap-6 text-sm font-semibold text-sand/80 md:flex">
