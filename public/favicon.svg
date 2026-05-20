@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="108 85 284 330">
+  <defs>
+    <clipPath id="rf">
+      <polygon points="250,248 389,168 389,330 250,410"/>
+    </clipPath>
+  </defs>
+
+  <!-- Cara izquierda (sombra) -->
+  <polygon points="111,168 250,248 250,410 111,330" fill="#6b3c18"/>
+
+  <!-- Cara superior (iluminada) -->
+  <polygon points="250,88 389,168 250,248 111,168" fill="#f0e4b6"/>
+
+  <!-- Cara derecha (frente con QR) -->
+  <polygon points="389,168 389,330 250,410 250,248" fill="#c8a030"/>
+
+  <!-- Código QR sobre cara derecha -->
+  <g clip-path="url(#rf)">
+    <g transform="matrix(139,-80,0,162,250,248)">
+      <!-- Marcador esquina: arriba-izquierda -->
+      <rect x="0.06" y="0.06" width="0.26" height="0.26" fill="#1f1712"/>
+      <rect x="0.11" y="0.11" width="0.16" height="0.16" fill="#c8a030"/>
+      <rect x="0.15" y="0.15" width="0.08" height="0.08" fill="#1f1712"/>
+      <!-- Marcador esquina: arriba-derecha -->
+      <rect x="0.68" y="0.06" width="0.26" height="0.26" fill="#1f1712"/>
+      <rect x="0.73" y="0.11" width="0.16" height="0.16" fill="#c8a030"/>
+      <rect x="0.77" y="0.15" width="0.08" height="0.08" fill="#1f1712"/>
+      <!-- Marcador esquina: abajo-izquierda -->
+      <rect x="0.06" y="0.68" width="0.26" height="0.26" fill="#1f1712"/>
+      <rect x="0.11" y="0.73" width="0.16" height="0.16" fill="#c8a030"/>
+      <rect x="0.15" y="0.77" width="0.08" height="0.08" fill="#1f1712"/>
+      <!-- Píxeles de datos -->
+      <rect x="0.40" y="0.08" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.54" y="0.08" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.08" y="0.40" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.08" y="0.54" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.40" y="0.40" width="0.25" height="0.11" fill="#1f1712"/>
+      <rect x="0.54" y="0.54" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.40" y="0.54" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.40" y="0.77" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.54" y="0.77" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.77" y="0.40" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.77" y="0.54" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.77" y="0.77" width="0.11" height="0.11" fill="#1f1712"/>
+      <rect x="0.54" y="0.40" width="0.11" height="0.11" fill="#1f1712"/>
+    </g>
+  </g>
+
+  <!-- Aristas del cubo -->
+  <polygon points="250,88 389,168 389,330 250,410 111,330 111,168"
+           fill="none" stroke="#1f1712" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="250" y1="248" x2="389" y2="168" stroke="#1f1712" stroke-width="5"/>
+  <line x1="250" y1="248" x2="111" y2="168" stroke="#1f1712" stroke-width="5"/>
+  <line x1="250" y1="248" x2="250" y2="410" stroke="#1f1712" stroke-width="5"/>
+</svg>
